@@ -5,7 +5,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=1E3A5F)](https://www.linkedin.com/in/sridhar-sahu-bluesilveremperor/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-SRIDHAR%20SAHU-0B1120?style=for-the-badge&labelColor=1E3A5F)](https://www.linkedin.com/in/sridhar-sahu-bluesilveremperor/)
 [![Email](https://img.shields.io/badge/EMAIL-sridharsahu.nov07%40gmail.com-0B1120?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=1E3A5F)](mailto:sridharsahu.nov07@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-BLUESILVEREMPEROR-0B1120?style=for-the-badge&logo=github&logoColor=F0F9FF&labelColor=1E3A5F)](https://github.com/BlueSilverEmperor)
 
