@@ -42,3 +42,10 @@
   <img src="https://img.shields.io/badge/Docker-0B1120?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-0B1120?style=flat-square&logo=linux&logoColor=94A3B8" alt="Linux" />
 </p>
+
+## Activity
+
+<div align="center">
+  <img src="./assets/stats.svg" alt="GitHub Activity Stats for BlueSilverEmperor" width="420" />
+  <img src="./assets/langs.svg" alt="Repository Languages for BlueSilverEmperor" width="420" />
+</div>
