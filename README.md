@@ -11,3 +11,9 @@
     <img src="https://img.shields.io/badge/GitHub-BlueSilverEmperor-0B1120?style=flat-square&labelColor=1E3A5F" alt="GitHub: BlueSilverEmperor" />
   </a>
 </div>
+
+## About
+
+- BTech in Information Science & Engineering at **NMIT, Bengaluru** (Expected 2029).
+- Building across **Kernel & Research**, **Cybersec & Ops**, **Full-Stack**, and **3D & Simulation**.
+- Active in **GDG NMIT**, **OSCode NMIT**, and **DataWiz Club**.
