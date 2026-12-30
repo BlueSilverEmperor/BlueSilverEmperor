@@ -27,3 +27,18 @@
 | ![Cybersec](https://img.shields.io/badge/%E2%97%86-Cybersec-0B1120?style=flat-square&labelColor=10B981) | **Autonomous AI Security Engine (AASE)** — Automated security & defense dashboard | [Demo](https://specter-aegis.vercel.app) · [Source](https://github.com/BlueSilverEmperor/specter-aegis) |
 | ![Full-Stack](https://img.shields.io/badge/%E2%97%86-Full--Stack-0B1120?style=flat-square&labelColor=06B6D4) | **Dayflow HRMS** — Flask, MySQL & Docker HR and payroll platform | [Demo](https://oodo-hrms.vercel.app) · [Source](https://github.com/BlueSilverEmperor/oodo) |
 | ![Spatial](https://img.shields.io/badge/%E2%97%86-Spatial-0B1120?style=flat-square&labelColor=2DD4BF) | **VoltVigil Digital Twin Simulator** — EV telemetry & Weibull reliability simulator | [Demo](https://voltvigil.vercel.app) · [Source](https://github.com/BlueSilverEmperor/VoltVigil) |
+
+## Tools
+
+<p>
+  <img src="https://img.shields.io/badge/C-0B1120?style=flat-square&logo=c&logoColor=818CF8" alt="C" />
+  <img src="https://img.shields.io/badge/Python-0B1120?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-0B1120?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-0B1120?style=flat-square&logo=react&logoColor=06B6D4" alt="React" />
+  <img src="https://img.shields.io/badge/Three.js-0B1120?style=flat-square&logo=threedotjs&logoColor=2DD4BF" alt="Three.js" />
+  <img src="https://img.shields.io/badge/FastAPI-0B1120?style=flat-square&logo=fastapi&logoColor=10B981" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-0B1120?style=flat-square&logo=flask&logoColor=F0F9FF" alt="Flask" />
+  <img src="https://img.shields.io/badge/MySQL-0B1120?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-0B1120?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-0B1120?style=flat-square&logo=linux&logoColor=94A3B8" alt="Linux" />
+</p>
