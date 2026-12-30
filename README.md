@@ -54,6 +54,6 @@
 ### `// 04 TELEMETRY`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BlueSilverEmperor&show_icons=true&bg_color=04070D&title_color=38BDF8&icon_color=10B981&text_color=94A3B8&border_color=1E3A5F&hide_border=false" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlueSilverEmperor&layout=compact&bg_color=04070D&title_color=38BDF8&text_color=94A3B8&border_color=1E3A5F&hide_border=false" height="165" alt="Top Languages" />
+  <img src="./assets/stats.svg" height="175" alt="GitHub Telemetry" />
+  <img src="./assets/langs.svg" height="175" alt="Top Languages" />
 </div>
